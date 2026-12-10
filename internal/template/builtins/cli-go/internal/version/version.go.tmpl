@@ -1,0 +1,20 @@
+package version
+
+import (
+	"fmt"
+
+	"hop.top/kit/go/console/cli"
+)
+
+var (
+	ver    = "dev"
+	commit = "none"
+	date   = "unknown"
+)
+
+func Version() string {
+	return fmt.Sprintf(
+		"%s (commit=%s, built=%s)",
+		cli.BuildVersion(ver), commit, date,
+	)
+}
