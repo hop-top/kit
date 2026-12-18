@@ -1,0 +1,6 @@
+# osv-scanner configuration, read by .github/workflows/vulnerability-scan.yml.
+# A bare `osv-scanner scan source -r .` from the repo root picks it up too.
+#
+# An entry names one advisory and says why it does not apply here. Nothing
+# is ignored in bulk, and an advisory with a fix is never listed: bump the
+# dependency instead.
